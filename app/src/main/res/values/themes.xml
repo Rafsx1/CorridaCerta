@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.CorridaCerta" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
