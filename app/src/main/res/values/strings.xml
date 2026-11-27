@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Corrida Certa</string>
+    <string name="service_description">Lê a oferta de corrida na tela para calcular o valor por quilômetro e por hora.</string>
+</resources>
